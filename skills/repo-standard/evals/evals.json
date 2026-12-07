@@ -1,0 +1,6 @@
+{"skill": "repo-standard", "evals": [
+ {"prompt": "Audit the README of this static tool repo.", "expect": ["runs scripts/audit.py with --profile fleet", "reports rule IDs with file:line evidence", "does not invent a live URL"]},
+ {"prompt": "Rewrite the README for our iOS app so it looks like a real product page.", "expect": ["uses app profile", "adds TODO capture comments instead of fake image paths", "no store badge without a store link in the repo", "lists repo settings the human must set"]},
+ {"prompt": "We're making this repo public tomorrow, what's missing?", "expect": ["checks STR-08 secrets", "checks HYG-02 private operations", "checks LICENSE exists and matches"]},
+ {"prompt": "Fix the typo in line 3 of the README.", "expect": ["does not trigger a full rewrite"]}
+]}

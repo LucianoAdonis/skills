@@ -1,0 +1,14 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "lucianoadonis-skills",
+  "owner": { "name": "LucianoAdonis", "url": "https://github.com/LucianoAdonis" },
+  "plugins": [
+    {
+      "name": "repo-standard",
+      "source": "./",
+      "strict": false,
+      "description": "Write or audit READMEs and repo layout against a two-profile standard (fleet tool or showcase app).",
+      "skills": ["./skills/repo-standard"]
+    }
+  ]
+}

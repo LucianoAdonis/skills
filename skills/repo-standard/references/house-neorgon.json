@@ -1,0 +1,3 @@
+{"banned_words": ["powerful", "seamless", "leverages", "robust", "utilize"],
+ "banned_chars": ["\u2014", "\u2013"],
+ "footer_regex": "Part of <a href=\"https://neorgon.com/\">Neorgon</a>|Made by <a href=\"https://neorgon.org/\">Neorgon</a>"}

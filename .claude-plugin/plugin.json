@@ -1,0 +1,8 @@
+{
+  "name": "lucianoadonis-skills",
+  "version": "0.1.0",
+  "description": "Agent skills by LucianoAdonis.",
+  "author": { "name": "LucianoAdonis" },
+  "license": "MIT",
+  "keywords": ["readme", "repository", "documentation", "audit"]
+}
