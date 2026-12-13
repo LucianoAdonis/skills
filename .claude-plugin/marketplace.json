@@ -9,6 +9,13 @@
       "strict": false,
       "description": "Write or audit READMEs and repo layout against a two-profile standard (fleet tool or showcase app).",
       "skills": ["./skills/repo-standard"]
+    },
+    {
+      "name": "social-data-endpoints",
+      "source": "./",
+      "strict": false,
+      "description": "Choose and call the right endpoint for public Reddit, Hacker News, Bluesky, Mastodon, YouTube or X data, with limits, terms and fallbacks.",
+      "skills": ["./skills/social-data-endpoints"]
     }
   ]
 }
