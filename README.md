@@ -5,6 +5,7 @@ Agent skills I use across my projects. Each skill is a folder under `skills/` in
 | Skill | What it does |
 |---|---|
 | [`repo-standard`](skills/repo-standard/SKILL.md) | Writes, rewrites or audits a README and repo layout against a two-profile standard: a lean `fleet` profile for small tools and a showcase `app` profile with screenshots. 50 rules with IDs, templates, a capture guide and a zero-dependency audit script. |
+| [`social-data-endpoints`](skills/social-data-endpoints/SKILL.md) | Picks and calls the right endpoint for public posts, comments and scores from Reddit, Hacker News, Bluesky, Mastodon, YouTube and X: auth, rate limits, what still works, fallbacks and terms, plus fetcher patterns and a fix-it table for 403s and 429s. Facts dated, with a check-before-use step. |
 
 ## Install
 
@@ -12,6 +13,7 @@ Agent skills I use across my projects. Each skill is a folder under `skills/` in
 
 ```bash
 npx skills add LucianoAdonis/skills --skill repo-standard
+npx skills add LucianoAdonis/skills --skill social-data-endpoints
 ```
 
 **Claude Code plugin:**
@@ -19,9 +21,10 @@ npx skills add LucianoAdonis/skills --skill repo-standard
 ```text
 /plugin marketplace add LucianoAdonis/skills
 /plugin install repo-standard@lucianoadonis-skills
+/plugin install social-data-endpoints@lucianoadonis-skills
 ```
 
-**By hand:** copy `skills/repo-standard/` into `~/.claude/skills/` or your project's `.claude/skills/`.
+**By hand:** copy a skill folder such as `skills/repo-standard/` into `~/.claude/skills/` or your project's `.claude/skills/`.
 
 ## Try it
 

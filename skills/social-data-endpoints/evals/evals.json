@@ -1,0 +1,7 @@
+{"skill": "social-data-endpoints", "evals": [
+ {"prompt": "Our Reddit fetcher hitting /r/indiegaming/new.json started returning 403. Fix it.", "expect": ["says the .json route is closed, not blocked by headers", "switches to Arctic Shift or the OAuth API", "does not add a spoofed User-Agent, cookies or proxies"]},
+ {"prompt": "Get live upvote counts for these 200 Reddit posts.", "expect": ["notes Arctic Shift scores freeze near the first 36 h", "checks whether OAuth credentials exist before relying on them", "stores observedAt with each count"]},
+ {"prompt": "Pull every video a YouTube channel has uploaded.", "expect": ["uses playlistItems.list on the UU uploads playlist", "does not use search.list for the full list"]},
+ {"prompt": "Add X posts about our game to the dashboard.", "expect": ["says X has no free tier", "asks before spending money"]},
+ {"prompt": "Build a fetcher for Bluesky posts mentioning our game.", "expect": ["runs a web search to confirm the access facts are current", "handles a 403 on searchPosts", "reads rate-limit headers"]}
+]}
