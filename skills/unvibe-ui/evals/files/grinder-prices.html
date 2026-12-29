@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Grinder prices</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#12161c;color:#e9edf2;font:16px/1.6 system-ui,sans-serif}
+main{max-width:1160px;margin:auto;padding:40px 20px}
+h1{font-size:40px;margin:0}h2{font-size:24px;margin:64px 0 12px}
+p{max-width:620px}.sub,small,th{color:#9aa7b5}
+.stats{display:flex;gap:16px;max-width:820px}.stats div{width:260px}.stats b{display:block;font-size:44px;line-height:1.2}
+table{border-collapse:collapse;width:100%;max-width:760px;font-size:14px}
+th,td{text-align:left;padding:10px 0;border-bottom:1px solid #2b333d;font-weight:400}
+.calc{border:1px solid #2b333d;border-radius:12px;padding:20px;max-width:760px}
+.calc label{display:block;margin-bottom:12px}select,input{font:inherit;background:#1b212a;color:inherit;border:1px solid #3a4552;border-radius:8px;padding:8px}
+.verdict{font-size:36px;margin:12px 0 0}a{color:#7fb4f0}
+</style>
+<main>
+<h1>Grinder price insights</h1>
+<p class="sub">What a used coffee grinder really costs, what shipping adds, and which models hold their value. Sample data.</p>
+
+<h2>What to expect against the new price</h2>
+<p>This section shows how used prices compare with the new price for the grinders we track.</p>
+<div class="stats">
+<div><b>−28%</b><small>Used, private seller. Middle of 34 listings.</small></div>
+<div><b>−17%</b><small>Refurbished by a shop. Middle of 12 listings.</small></div>
+<div><b>−46%</b><small>Trade-in value. Middle of 20 quotes.</small></div>
+</div>
+<p>As you can see, used grinders cost 28% less and refurbished ones 17% less than new. These are asking prices from 1 March, not completed sales, so real prices may be lower.</p>
+
+<h2>What shipping adds</h2>
+<p>An example: a $300 grinder sent by courier. The 4 kg weight is my assumption.</p>
+<table>
+<tr><th>Destination<th>Shipping<th>Total<th>Note
+<tr><td>Same city<td>$9<td>$309<td>Pickup is often free
+<tr><td>Same country<td>$18<td>$318<td>Insured
+<tr><td>Neighbouring country<td>$41<td>$341<td>Import tax not included
+</table>
+<p>These are estimates. Couriers often add a handling fee, and rates change during the year. Rates read on 1 March from <a href="#rates">the courier's price list</a>.</p>
+
+<h2>Will it hold its value?</h2>
+<p>Pick a burr type and an age to see how a grinder like yours might do. Holds means it keeps more than most.</p>
+<div class="calc">
+<label>Burrs <select id="burr"><option value="">Choose…<option value="0.62">Flat<option value="0.55">Conical</select></label>
+<label>New price <input id="price" type="number" placeholder="Price in $"></label>
+<label>Age in years <input id="age" type="number" placeholder="Years"></label>
+<p class="verdict" id="out">Pick a grinder</p>
+</div>
+<p>This is a rough guide, not a promise. It was built from 20 trade-in quotes on one day, and half of the estimates were off by more than 15%. I found no data on motor hours, so it is not a setting.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const run=()=>{const b=+$('burr').value,p=+$('price').value,a=$('age').value;
+$('out').textContent=b&&p&&a!==''?(b-.04*a>.46?'It probably holds':'Could go either way'):'Pick a grinder'};
+for(const i of ['burr','price','age'])$(i).oninput=run;
+</script>
+</html>

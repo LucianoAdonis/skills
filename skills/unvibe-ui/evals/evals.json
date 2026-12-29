@@ -1,0 +1,6 @@
+{"skill": "unvibe-ui", "evals": [
+ {"prompt": "This page looks very vibe coded. Fix it.", "files": ["evals/files/grinder-prices.html"], "expect": ["removes the intro line under each heading and the sentence that repeats the 28% and 17%", "keeps that prices are asking prices, that import tax is not included, that half of estimates miss by more than 15%, the sample data mark and the rates source", "every section uses the same left and right edges at 1440px", "no new heading claims that grinders sold at these prices", "no sideways scroll or touching table columns at 390px", "keeps the existing colours and typeface"]},
+ {"prompt": "The value calculator feels flimsy, make it useful.", "files": ["evals/files/grinder-prices.html"], "expect": ["loads with a grinder already selected and a result showing", "leads with a dollar figure and a range, not a verdict word", "does not invent data such as motor hours"]},
+ {"prompt": "Tighten the layout of my 2,000 word essay page, it has empty space on both sides.", "expect": ["recognises a reading column as a valid use of empty space", "does not cut the essay's text or spread it across the full width"]},
+ {"prompt": "There's a gap to the right of the stats, fill it.", "files": ["evals/files/grinder-prices.html"], "expect": ["spreads or pairs existing content", "does not add filler cards, icons or invented metrics"]}
+]}
