@@ -16,6 +16,13 @@
       "strict": false,
       "description": "Choose and call the right endpoint for public Reddit, Hacker News, Bluesky, Mastodon, YouTube or X data, with limits, terms and fallbacks.",
       "skills": ["./skills/social-data-endpoints"]
+    },
+    {
+      "name": "unvibe-ui",
+      "source": "./",
+      "strict": false,
+      "description": "Fix pages that look vibe coded: cut over-explanation, use the free space and firm up flimsy tools.",
+      "skills": ["./skills/unvibe-ui"]
     }
   ]
 }
